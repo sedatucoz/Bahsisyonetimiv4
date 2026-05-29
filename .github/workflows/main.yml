@@ -46,8 +46,8 @@ jobs:
           chmod +x ./gradlew
           
           # KSP IntelliJ NullPointer Hatası İçin Kesin Çözüm Komutu:
-          # --no-daemon: Arka plan servisini kapatıp her şeyi temiz süreçte çalıştırır.
-          # --no-build-cache: Hatalı önbellekleri bypass eder.
+          # --no-daemon: Arka plan servisini (daemon) kapatıp her şeyi sıfırdan, temiz bir süreçte çalıştırır.
+          # --no-build-cache: Önbellekte kalmış hatalı ksp/intellij servis yapılandırmalarını bypass eder.
           ./gradlew assembleDebug --no-daemon --no-build-cache
 
       - name: APK yükle
